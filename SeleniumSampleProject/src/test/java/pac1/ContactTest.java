@@ -22,4 +22,9 @@ public class ContactTest {
 	{
 		System.out.println("Executed modifyContact");
 	}
+	@Test
+	public void deleteContact()
+	{
+		System.out.println("Executed deleteContact");
+	}
 }
